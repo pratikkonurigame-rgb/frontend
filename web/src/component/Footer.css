@@ -1,0 +1,42 @@
+/* Footer */
+.footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 30px;
+}
+
+/* Title */
+.footer h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* Copyright text */
+.footer p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* Links container */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+/* Individual links */
+.footer-links span {
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.footer-links span:hover {
+  color: #3498db;
+  text-decoration: underline;
+}
